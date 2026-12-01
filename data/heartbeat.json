@@ -1,24 +1,24 @@
 {
   "daily_run": {
     "status": "ok",
-    "asof": "2026-11-27",
+    "asof": "2024-01-10",
     "days": [
-      "2026-11-27"
+      "2024-01-10"
     ],
     "statuses": [
       "ok"
     ],
-    "last_success": "2026-11-28T00:57:07"
+    "last_success": "2026-12-01T00:00:41"
   },
   "taxonomy": {
-    "taxonomy_fetch": "ok",
-    "clist_fetch": "ok",
-    "unmapped_count": 65,
-    "ipo_unmapped_alert_count": 65,
+    "taxonomy_fetch": "skipped_no_diff",
+    "clist_fetch": "fail",
+    "unmapped_count": null,
+    "ipo_unmapped_alert_count": null,
     "yaml_quarantine_size": 67,
     "map_version": "sw2021-v3",
-    "taxonomy_commit": "038dbb0413e659c32837ed531598e7cd09c3e1d9",
-    "updated_at": "2026-11-27T20:01:08Z"
+    "taxonomy_commit": "",
+    "updated_at": "2026-12-01T00:07:25Z"
   },
-  "updated_at": "2026-11-28T00:57:07"
+  "updated_at": "2026-12-01T00:00:41"
 }
