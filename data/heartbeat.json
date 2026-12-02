@@ -8,17 +8,17 @@
     "statuses": [
       "ok"
     ],
-    "last_success": "2026-12-01T00:00:41"
+    "last_success": "2026-12-02T08:39:40"
   },
   "taxonomy": {
-    "taxonomy_fetch": "skipped_no_diff",
+    "taxonomy_fetch": "fail",
     "clist_fetch": "fail",
     "unmapped_count": null,
     "ipo_unmapped_alert_count": null,
     "yaml_quarantine_size": 67,
     "map_version": "sw2021-v3",
     "taxonomy_commit": "",
-    "updated_at": "2026-12-01T00:07:25Z"
+    "updated_at": "2026-12-02T08:45:59Z"
   },
-  "updated_at": "2026-12-01T00:00:41"
+  "updated_at": "2026-12-02T08:39:40"
 }
