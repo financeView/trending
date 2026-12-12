@@ -1,14 +1,16 @@
 {
   "daily_run": {
     "status": "ok",
-    "asof": "2024-01-10",
+    "asof": "2026-12-11",
     "days": [
-      "2024-01-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "statuses": [
+      "ok",
       "ok"
     ],
-    "last_success": "2026-12-12T04:04:59"
+    "last_success": "2026-12-12T09:08:58"
   },
   "taxonomy": {
     "taxonomy_fetch": "ok",
@@ -20,5 +22,5 @@
     "taxonomy_commit": "7b8bd92c93453a940a137ce4fabfb6f39bc07530",
     "updated_at": "2026-12-12T04:11:08Z"
   },
-  "updated_at": "2026-12-12T04:04:59"
+  "updated_at": "2026-12-12T09:08:58"
 }
